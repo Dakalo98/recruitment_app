@@ -1,0 +1,256 @@
+/* General Styles */
+body {
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+background-color: #eef2f7;
+color: #333;
+margin: 0;
+padding: 0;
+}
+
+/* Header & Footer */
+header, footer {
+background-color: #007BFF;
+color: white;
+text-align: center;
+padding: 15px 0;
+box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+footer {
+font-size: 14px;
+}
+
+/* Navigation Links */
+nav {
+margin-top: 10px;
+}
+
+nav a {
+color: white;
+margin: 0 15px;
+text-decoration: none;
+font-weight: 600;
+transition: color 0.3s ease;
+}
+
+nav a:hover {
+text-decoration: underline;
+color: #dfefff;
+}
+
+/* Main Section */
+main {
+padding: 30px 20px;
+}
+
+/* Form Styling */
+form {
+max-width: 500px;
+margin: 30px auto;
+background-color: #ffffff;
+padding: 25px;
+border-radius: 10px;
+box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+form label {
+font-weight: 600;
+display: block;
+margin-bottom: 6px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="file"],
+input[type="password"],
+button {
+width: 100%;
+padding: 12px;
+margin: 10px 0 20px 0;
+border-radius: 6px;
+border: 1px solid #ccc;
+font-size: 15px;
+transition: border-color 0.3s;
+}
+
+input:focus {
+outline: none;
+border-color: #007BFF;
+box-shadow: 0 0 4px rgba(0, 123, 255, 0.4);
+}
+
+/* Buttons */
+button {
+background-color: #007BFF;
+border: none;
+color: white;
+font-weight: bold;
+cursor: pointer;
+transition: background-color 0.3s, transform 0.2s;
+}
+
+button:hover {
+background-color: #0056b3;
+transform: translateY(-1px);
+}
+
+/* Tables */
+table {
+width: 95%;
+margin: 30px auto;
+border-collapse: collapse;
+background-color: white;
+border-radius: 10px;
+overflow: hidden;
+box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+th, td {
+padding: 14px 12px;
+border-bottom: 1px solid #eee;
+text-align: center;
+font-size: 15px;
+}
+
+th {
+background-color: #007BFF;
+color: white;
+text-transform: uppercase;
+font-size: 14px;
+}
+
+tr:hover {
+background-color: #f9f9f9;
+}
+
+.download-link {
+color: #28a745;
+font-weight: bold;
+text-decoration: none;
+transition: color 0.2s;
+}
+
+.download-link:hover {
+color: #1e7e34;
+text-decoration: underline;
+}
+
+/* Error message (used in login page) */
+.error-message {
+color: #d9534f;
+background-color: #f8d7da;
+padding: 10px;
+border-radius: 5px;
+text-align: center;
+margin-top: 10px;
+}
+
+/* Search Box */
+.search-box {
+width: 60%;
+margin: 20px auto;
+display: flex;
+justify-content: center;
+}
+
+.search-box input[type="text"] {
+width: 80%;
+padding: 10px;
+border-radius: 6px 0 0 6px;
+border: 1px solid #ccc;
+font-size: 15px;
+outline: none;
+}
+
+.search-box button {
+padding: 10px 20px;
+border: none;
+background-color: #007BFF;
+color: white;
+border-radius: 0 6px 6px 0;
+font-weight: bold;
+cursor: pointer;
+transition: background-color 0.3s;
+}
+
+.search-box button:hover {
+background-color: #0056b3;
+}
+
+/* Responsive Layout */
+@media (max-width: 768px) {
+nav a {
+display: block;
+margin: 10px 0;
+}
+
+form,
+table,
+.search-box {
+width: 95%;
+}
+
+.search-box {
+flex-direction: column;
+align-items: stretch;
+}
+
+.search-box input[type="text"],
+.search-box button {
+width: 100%;
+border-radius: 6px;
+margin: 5px 0;
+}
+}
+/* Welcome Section */
+.welcome-section {
+text-align: center;
+padding: 60px 20px;
+background: linear-gradient(to right, #f5f7fa, #e2eafc);
+border-radius: 8px;
+margin: 30px auto;
+max-width: 800px;
+box-shadow: 0 4px 10px rgba(0, 123, 255, 0.1);
+}
+
+.welcome-section h2 {
+font-size: 2em;
+margin-bottom: 15px;
+color: #007BFF;
+}
+
+.welcome-section p {
+font-size: 1.2em;
+color: #444;
+margin-bottom: 30px;
+}
+
+.cta-button {
+background-color: #007BFF;
+color: white;
+text-decoration: none;
+padding: 12px 25px;
+border-radius: 5px;
+font-weight: bold;
+transition: 0.3s;
+}
+
+.cta-button:hover {
+background-color: #0056b3;
+}
+footer {
+    background-color: #007BFF;
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+    font-size: 14px;
+}
+
+footer small {
+    display: block;
+    margin-top: 5px;
+    font-weight: normal;
+    color: #d1e7ff;
+    font-style: italic;
+}
+
